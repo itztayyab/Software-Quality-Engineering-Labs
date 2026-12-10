@@ -1,0 +1,20 @@
+{
+  "checkbox": {
+    "id": "hobbies-checkbox-1",
+    "selected": true
+  },
+  "radios": [
+    {
+      "selected": true,
+      "value": "Male"
+    },
+    {
+      "selected": false,
+      "value": "Female"
+    },
+    {
+      "selected": false,
+      "value": "Other"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "fields": [
+    {
+      "border": "rgb(220, 53, 69)",
+      "checked": false,
+      "id": "firstName",
+      "message": "Please fill out this field.",
+      "missing": true,
+      "valid": false,
+      "value": ""
+    },
+    {
+      "border": "rgb(220, 53, 69)",
+      "checked": false,
+      "id": "lastName",
+      "message": "Please fill out this field.",
+      "missing": true,
+      "valid": false,
+      "value": ""
+    },
+    {
+      "border": "rgb(220, 53, 69)",
+      "checked": false,
+      "id": "gender-radio-1",
+      "message": "Please select one of these options.",
+      "missing": true,
+      "valid": false,
+      "value": "Male"
+    },
+    {
+      "border": "rgb(220, 53, 69)",
+      "checked": false,
+      "id": "gender-radio-2",
+      "message": "Please select one of these options.",
+      "missing": true,
+      "valid": false,
+      "value": "Female"
+    },
+    {
+      "border": "rgb(220, 53, 69)",
+      "checked": false,
+      "id": "gender-radio-3",
+      "message": "Please select one of these options.",
+      "missing": true,
+      "valid": false,
+      "value": "Other"
+    },
+    {
+      "border": "rgb(220, 53, 69)",
+      "checked": false,
+      "id": "userNumber",
+      "message": "",
+      "missing": true,
+      "valid": false,
+      "value": ""
+    }
+  ],
+  "formClass": "was-validated",
+  "title": "demosite",
+  "url": "https://demoqa.com/automation-practice-form"
+}

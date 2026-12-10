@@ -1,0 +1,36 @@
+{
+  "gender": [
+    {
+      "selected": true,
+      "value": "Male"
+    },
+    {
+      "selected": false,
+      "value": "Female"
+    },
+    {
+      "selected": false,
+      "value": "Other"
+    }
+  ],
+  "title": "demosite",
+  "url": "https://demoqa.com/automation-practice-form",
+  "values": [
+    {
+      "id": "firstName",
+      "value": "Sample"
+    },
+    {
+      "id": "lastName",
+      "value": "Student"
+    },
+    {
+      "id": "userEmail",
+      "value": "<redacted>"
+    },
+    {
+      "id": "userNumber",
+      "value": "<redacted>"
+    }
+  ]
+}
