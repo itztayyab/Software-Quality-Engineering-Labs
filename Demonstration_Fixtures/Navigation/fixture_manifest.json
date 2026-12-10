@@ -1,0 +1,23 @@
+{
+  "scope": "LOCAL DEMONSTRATION ONLY. These pages are not snapshots or copies of live websites.",
+  "pages": [
+    {
+      "title": "Lab Practice - Home",
+      "path": "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html",
+      "uri": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/home.html",
+      "fixture_type": "generated local demonstration; not external website content"
+    },
+    {
+      "title": "Lab Practice - Python",
+      "path": "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html",
+      "uri": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/python.html",
+      "fixture_type": "generated local demonstration; not external website content"
+    },
+    {
+      "title": "Lab Practice - Selenium",
+      "path": "/workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html",
+      "uri": "file:///workspace/scratch/4771a21be2b9/tmp/lab_runtime/navigation_fixtures/selenium.html",
+      "fixture_type": "generated local demonstration; not external website content"
+    }
+  ]
+}
