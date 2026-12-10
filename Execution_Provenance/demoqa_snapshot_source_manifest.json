@@ -1,0 +1,66 @@
+{
+  "label": "LOCAL SNAPSHOT - not live-site execution",
+  "source_page": "https://demoqa.com/automation-practice-form",
+  "downloaded_utc": "2026-12-09T12:08:29.116897+00:00",
+  "tls_verification": "default urllib verification through configured environment proxy; unchanged",
+  "rewrites": [],
+  "assets": [
+    {
+      "source_url": "https://demoqa.com/automation-practice-form",
+      "local_path": "index.html",
+      "bytes": 436,
+      "sha256": "8071177dc310bec4fc6563f167c5e9e4cb92ffc64ca2a2e3682e659afad6c14e",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "source_url": "https://demoqa.com/vite.svg",
+      "local_path": "vite.svg",
+      "bytes": 1497,
+      "sha256": "4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb",
+      "content_type": "image/svg+xml"
+    },
+    {
+      "source_url": "https://demoqa.com/assets/index-D_rDx8ml.js",
+      "local_path": "assets/index-D_rDx8ml.js",
+      "bytes": 921061,
+      "sha256": "d6045606f3373c212bc745aad7ff9858fa300219198bfad00d724e40c4f923f3",
+      "content_type": "text/javascript; charset=utf-8"
+    },
+    {
+      "source_url": "https://demoqa.com/assets/index-pe2EUVKA.css",
+      "local_path": "assets/index-pe2EUVKA.css",
+      "bytes": 300761,
+      "sha256": "d04eaab96993c442f1ab572d6f5c99335ce12f0ec28b3652014cd325c42ad566",
+      "content_type": "text/css; charset=utf-8"
+    },
+    {
+      "source_url": "https://demoqa.com/assets/Toolsqa-DZdwt2ul.jpg",
+      "local_path": "assets/Toolsqa-DZdwt2ul.jpg",
+      "bytes": 7232,
+      "sha256": "7ce85356787d4565f6dd02e9cc6ae989cc24baaa8cf7cecd45b427cf94ea5989",
+      "content_type": "image/jpeg"
+    },
+    {
+      "source_url": "https://demoqa.com/assets/WB-u-E_TRWX.svg",
+      "local_path": "assets/WB-u-E_TRWX.svg",
+      "bytes": 477016,
+      "sha256": "a8bb940e5999785c30d38186c259d5906327dee08cb7c39b55108b0616730990",
+      "content_type": "image/svg+xml"
+    },
+    {
+      "source_url": "https://demoqa.com/assets/gplaypattern-DtLXoPaW.jpg",
+      "local_path": "assets/gplaypattern-DtLXoPaW.jpg",
+      "bytes": 4230,
+      "sha256": "b92f953a106826fd65ff7ddf806621966bd2a9063f614aca35180eb3813f62da",
+      "content_type": "image/jpeg"
+    },
+    {
+      "source_url": "https://demoqa.com/src/assets/bg4.jpg",
+      "local_path": "src/assets/bg4.jpg",
+      "bytes": 436,
+      "sha256": "8071177dc310bec4fc6563f167c5e9e4cb92ffc64ca2a2e3682e659afad6c14e",
+      "content_type": "text/html; charset=utf-8"
+    }
+  ],
+  "preservation_note": "Original HTML, JavaScript, CSS and downloaded image/font bytes preserved. Root-relative assets resolve on the local server; no content rewriting required."
+}
